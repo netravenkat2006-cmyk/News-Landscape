@@ -1,0 +1,20 @@
+Microsoft Windows [Version 10.0.18362.30]
+(c) 2019 Microsoft Corporation. All rights reserved.
+
+D:\INSIGHT STREAM\code>npm start
+
+> news-app@0.1.0 start
+> react-scripts start
+
+Browserslist: caniuse-lite is outdated. Please run:
+Compiled successfully!
+
+You can now view news-app in the browser.        
+
+  Local:            http://localhost:3000        
+  On Your Network:  http://10.64.178.78:3000     
+
+Note that the development build is not optimized.
+To create a production build, use npm run build. 
+
+webpack compiled successfully
